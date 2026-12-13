@@ -21,12 +21,12 @@
 - [x] 4.1 Update `cli.js` for a file or folder of `.xml` (exit 2 for anything else), and pass the language order to the report. Write `test/fixtures/planted.xml`, `test/fixtures/README.md` (one row per planted problem) and `test/fixtures/games/`. Rewrite `test/cli.test.js` so the planted file produces exactly the listed findings and the exit codes are 0, 1 and 2 in the right cases. Verify with `npm test`.
 - [x] 4.2 Write `examples/star-harbor/strings.xml` (about 20 strings × 10 languages, all new text) with the realistic problems in design.md section 8, and add an end-to-end test that checks `6 errors, 1 warning.` and the `Respin`/`tr` note. Verify with `npm test`.
 - [x] 4.3 Delete `test/fixtures/original-test-task.xml`, `test/fixtures/locales/` and `examples/comet-coins/`. Verify that `grep -rniE "original-test-task|FEATURE_|Roboto|\\$\\{variable" --exclude-dir=node_modules --exclude-dir=openspec .` finds nothing, and `npm test` passes.
-- [ ] 4.4 Run `node cli.js examples/star-harbor/strings.xml` in a real terminal and check by eye that the colors are readable on a light and a dark theme.
+- [x] 4.4 Run `node cli.js examples/star-harbor/strings.xml` in a real terminal and check by eye that the colors are readable on a light and a dark theme.
 
 ## 5. Repository files
 
 - [x] 5.1 Add the MIT `LICENSE`, and set `license`, `engines.node >=20` and `repository` in `package.json`. Add `.gitignore` (`node_modules/`, `.DS_Store`). Verify that `npm test` passes and `git status` doesn't list `node_modules`.
-- [ ] 5.2 Add `.github/workflows/ci.yml` (push and pull_request, Node 20 and 22, `npm ci`, `npm test`). Verify that `npx --yes yaml-lint .github/workflows/ci.yml` passes, and after task 7.2 that the first run is green.
+- [x] 5.2 Add `.github/workflows/ci.yml` (push and pull_request, Node 20 and 22, `npm ci`, `npm test`). Verify that `npx --yes yaml-lint .github/workflows/ci.yml` passes, and after task 7.2 that the first run is green.
 
 ## 6. README
 
@@ -35,8 +35,8 @@
 
 ## 7. Publish
 
-- [ ] 7.1 Keep `.claude/` and `.agents/` out of the repo (`.gitignore`). Make the first commit and check with `git ls-files` that no file from the first version's data, `materials/` or `node_modules/` is included.
-- [ ] 7.2 Owner creates the empty public repo `tech-doccos/string-validator`. Add the remote, push `main`, and verify that the Actions run is green and the badge shows "passing".
+- [x] 7.1 Keep `.claude/` and `.agents/` out of the repo (`.gitignore`). Make the first commit and check with `git ls-files` that no file from the first version's data, `materials/` or `node_modules/` is included.
+- [x] 7.2 Owner creates the empty public repo `tech-doccos/string-validator`. Add the remote, push `main`, and verify that the Actions run is green and the badge shows "passing".
 
 ## Workflow follow-up
 
