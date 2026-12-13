@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Every string has one planted problem. See README.md in this folder. Check with four-languages.config.json. -->
+<strings game="planted-sample" source="en">
+  <string key="UI_SPIN">
+    <text lang="en">Spin</text>
+    <text lang="de">Drehen</text>
+    <text lang="es">Giro</text>
+    <text lang="tr">Çevir</text>
+  </string>
+  <string key="ui.bet">
+    <text lang="en">Bet</text>
+    <text lang="de">Einsatz</text>
+    <text lang="es">Apuesta</text>
+    <text lang="tr">Bahis</text>
+  </string>
+  <string key="ui.bet">
+    <text lang="en">Bet</text>
+    <text lang="de">Einsatz</text>
+    <text lang="es">Apuesta</text>
+    <text lang="tr">Bahis</text>
+  </string>
+  <string>
+    <text lang="en">Autoplay</text>
+    <text lang="de">Autoplay</text>
+    <text lang="es">Juego automático</text>
+    <text lang="tr">Otomatik oyun</text>
+  </string>
+  <string key="ui.menu" maxLength="ten">
+    <text lang="en">Menu</text>
+    <text lang="de">Menü</text>
+    <text lang="es">Menú</text>
+    <text lang="tr">Menü</text>
+  </string>
+  <string key="ui.info">
+    <text lang="en">Info</text>
+    <text lang="de">Info</text>
+    <text lang="es">Info</text>
+    <text lang="tr">Bilgi</text>
+    <text>Info</text>
+  </string>
+  <string key="ui.sound">
+    <text lang="en">Sound</text>
+    <text lang="de">Ton</text>
+    <text lang="es">Sonido</text>
+    <text lang="tr">Ses</text>
+    <text lang="de">Ton</text>
+  </string>
+  <string key="ui.settings">
+    <text lang="en">Settings</text>
+    <text lang="de">Einstellungen</text>
+    <text lang="es">Ajustes</text>
+    <text lang="tr">Ayarlar</text>
+    <text lang="nl">Instellingen</text>
+  </string>
+  <string key="ui.turbo">
+    <text lang="de">Turbo</text>
+    <text lang="es">Turbo</text>
+    <text lang="tr">Turbo</text>
+  </string>
+  <string key="ui.history">
+    <text lang="en">History</text>
+    <text lang="de">Verlauf</text>
+    <text lang="es">Historial</text>
+  </string>
+  <string key="rules.rng">
+    <text lang="en">Game results are determined by a certified random number generator.</text>
+    <text lang="de">Spielergebnisse werden von einem zertifizierten Zufallszahlengenerator bestimmt.</text>
+    <text lang="es"></text>
+    <text lang="tr">Oyun sonuçları sertifikalı bir rastgele sayı üreteci tarafından belirlenir.</text>
+  </string>
+  <string key="bonus.multiplier">
+    <text lang="en">All wins x{multiplier}</text>
+    <text lang="de">Alle Gewinne x{multi}</text>
+    <text lang="es">Todas las ganancias x{multiplier}</text>
+    <text lang="tr">Tüm kazançlar x{multiplier}</text>
+  </string>
+  <string key="bonus.free_spins.won">
+    <text lang="en">You won {count} Free Spins!</text>
+    <text lang="de">Du hast {count} Freispiele gewonnen!</text>
+    <text lang="es">¡Has ganado {count} giros gratis!</text>
+    <text lang="tr">Ücretsiz dönüş kazandınız!</text>
+  </string>
+  <string key="ui.buy_bonus" maxLength="12">
+    <text lang="en">Buy Bonus</text>
+    <text lang="de">Bonus kaufen jetzt</text>
+    <text lang="es">Comprar bono</text>
+    <text lang="tr">Bonus al</text>
+  </string>
+  <string key="ui.autoplay_stop">
+    <text lang="en">Stop</text>
+    <text lang="de">Stopp</text>
+    <text lang="es">Detener </text>
+    <text lang="tr">Durdur</text>
+  </string>
+  <string key="ui.spin_hint">
+    <text lang="en">Press Spin to start</text>
+    <text lang="de">Drücke Drehen zum Starten</text>
+    <text lang="es">Pulsa Tirada para empezar</text>
+    <text lang="tr">Başlamak için Çevir'e basın</text>
+  </string>
+  <string key="bonus.respin">
+    <text lang="en">Respin triggered!</text>
+    <text lang="de">Respin ausgelöst!</text>
+    <text lang="es">¡Re-giro activado!</text>
+    <text lang="tr">Respin tetiklendi!</text>
+  </string>
+  <string key="jackpot.grand">
+    <text lang="en">GRAND jackpot</text>
+    <text lang="de">GROSS-Jackpot</text>
+    <text lang="es">Jackpot GRAND</text>
+    <text lang="tr">GRAND jackpot</text>
+  </string>
+</strings>

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<strings game="clean-sample" source="en">
+  <string key="ui.spin" maxLength="10">
+    <text lang="en">Spin</text>
+    <text lang="de">Drehen</text>
+    <text lang="es">Giro</text>
+    <text lang="fr">Tour</text>
+    <text lang="it">Giro</text>
+    <text lang="pt">Giro</text>
+    <text lang="pl">Spin</text>
+    <text lang="uk">Спін</text>
+    <text lang="tr">Çevir</text>
+    <text lang="ja">スピン</text>
+  </string>
+  <string key="ui.bet" maxLength="12">
+    <text lang="en">Bet</text>
+    <text lang="de">Einsatz</text>
+    <text lang="es">Apuesta</text>
+    <text lang="fr">Mise</text>
+    <text lang="it">Puntata</text>
+    <text lang="pt">Aposta</text>
+    <text lang="pl">Zakład</text>
+    <text lang="uk">Ставка</text>
+    <text lang="tr">Bahis</text>
+    <text lang="ja">ベット</text>
+  </string>
+  <string key="ui.paytable">
+    <text lang="en">Paytable &amp; Rules</text>
+    <text lang="de">Gewinntabelle &amp; Regeln</text>
+    <text lang="es">Tabla de pagos &amp; reglas</text>
+    <text lang="fr">Table des gains &amp; règles</text>
+    <text lang="it">Tabella dei pagamenti &amp; regole</text>
+    <text lang="pt">Tabela de pagamentos &amp; regras</text>
+    <text lang="pl">Tabela wypłat &amp; zasady</text>
+    <text lang="uk">Таблиця виплат &amp; правила</text>
+    <text lang="tr">Ödeme tablosu &amp; kurallar</text>
+    <text lang="ja">配当表 &amp; ルール</text>
+  </string>
+  <string key="bonus.free_spins.won">
+    <text lang="en">You won {count} Free Spins!</text>
+    <text lang="de">Du hast {count} Freispiele gewonnen!</text>
+    <text lang="es">¡Has ganado {count} giros gratis!</text>
+    <text lang="fr">Vous avez gagné {count} tours gratuits !</text>
+    <text lang="it">Hai vinto {count} giri gratis!</text>
+    <text lang="pt">Você ganhou {count} rodadas grátis!</text>
+    <text lang="pl">Wygrałeś {count} darmowych spinów!</text>
+    <text lang="uk">Ви виграли {count} безкоштовних спінів!</text>
+    <text lang="tr">{count} ücretsiz dönüş kazandınız!</text>
+    <text lang="ja">フリースピンを{count}回獲得しました！</text>
+  </string>
+  <string key="jackpot.grand.won">
+    <text lang="en">You won the GRAND jackpot: {amount}!</text>
+    <text lang="de">Du hast den GRAND-Jackpot gewonnen: {amount}!</text>
+    <text lang="es">¡Has ganado el jackpot GRAND: {amount}!</text>
+    <text lang="fr">Vous avez gagné le jackpot GRAND : {amount} !</text>
+    <text lang="it">Hai vinto il jackpot GRAND: {amount}!</text>
+    <text lang="pt">Você ganhou o jackpot GRAND: {amount}!</text>
+    <text lang="pl">Wygrałeś jackpot GRAND: {amount}!</text>
+    <text lang="uk">Ви виграли GRAND джекпот: {amount}!</text>
+    <text lang="tr">GRAND jackpotu kazandınız: {amount}!</text>
+    <text lang="ja">GRANDジャックポット獲得：{amount}！</text>
+  </string>
+  <string key="rules.rtp">
+    <text lang="en">The theoretical return to player is {rtp}%.</text>
+    <text lang="de">Die theoretische Auszahlungsquote beträgt {rtp} %.</text>
+    <text lang="es">El retorno teórico al jugador es del {rtp} %.</text>
+    <text lang="fr">Le taux de redistribution théorique est de {rtp} %.</text>
+    <text lang="it">Il ritorno teorico al giocatore è del {rtp}%.</text>
+    <text lang="pt">O retorno teórico ao jogador é de {rtp}%.</text>
+    <text lang="pl">Teoretyczny zwrot dla gracza wynosi {rtp}%.</text>
+    <text lang="uk">Теоретичне повернення гравцю становить {rtp}%.</text>
+    <text lang="tr">Teorik oyuncuya geri dönüş oranı %{rtp}.</text>
+    <text lang="ja">理論上のプレイヤー還元率は{rtp}%です。</text>
+  </string>
+</strings>

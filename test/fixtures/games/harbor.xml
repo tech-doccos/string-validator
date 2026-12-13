@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<strings game="harbor" source="en">
+  <string key="ui.bet" maxLength="10">
+    <text lang="en">Bet</text>
+    <text lang="de">Einsatz</text>
+    <text lang="es">Apuesta</text>
+  </string>
+</strings>

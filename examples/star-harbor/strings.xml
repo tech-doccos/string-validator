@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<strings game="star-harbor" source="en">
+  <string key="ui.spin" maxLength="10">
+    <text lang="en">Spin</text>
+    <text lang="de">Drehen</text>
+    <text lang="es">Giro</text>
+    <text lang="fr">Tour</text>
+    <text lang="it">Giro</text>
+    <text lang="pt">Giro</text>
+    <text lang="pl">Spin</text>
+    <text lang="uk">Спін</text>
+    <text lang="tr">Çevir</text>
+    <text lang="ja">スピン</text>
+  </string>
+  <string key="ui.bet" maxLength="12">
+    <text lang="en">Bet</text>
+    <text lang="de">Einsatz</text>
+    <text lang="es">Apuesta</text>
+    <text lang="fr">Mise</text>
+    <text lang="it">Puntata </text>
+    <text lang="pt">Aposta</text>
+    <text lang="pl">Zakład</text>
+    <text lang="uk">Ставка</text>
+    <text lang="tr">Bahis</text>
+    <text lang="ja">ベット</text>
+  </string>
+  <string key="ui.total_bet">
+    <text lang="en">Total Bet: {amount}</text>
+    <text lang="de">Gesamteinsatz: {amount}</text>
+    <text lang="es">Apuesta total: {amount}</text>
+    <text lang="fr">Mise totale : {amount}</text>
+    <text lang="it">Puntata totale: {amount}</text>
+    <text lang="pt">Aposta total: {amount}</text>
+    <text lang="pl">Łączny zakład: {amount}</text>
+    <text lang="uk">Загальна ставка: {amount}</text>
+    <text lang="tr">Toplam bahis: {amount}</text>
+    <text lang="ja">合計ベット：{amount}</text>
+  </string>
+  <string key="ui.autoplay" maxLength="14">
+    <text lang="en">Autoplay</text>
+    <text lang="de">Autoplay</text>
+    <text lang="es">Automático</text>
+    <text lang="fr">Jeu auto</text>
+    <text lang="it">Autoplay</text>
+    <text lang="pt">Automático</text>
+    <text lang="pl">Autogra</text>
+    <text lang="uk">Автогра</text>
+    <text lang="ja">オートプレイ</text>
+  </string>
+  <string key="ui.turbo" maxLength="10">
+    <text lang="en">Turbo</text>
+    <text lang="de">Turbo</text>
+    <text lang="es">Turbo</text>
+    <text lang="fr">Turbo</text>
+    <text lang="it">Turbo</text>
+    <text lang="pt">Turbo</text>
+    <text lang="pl">Turbo</text>
+    <text lang="uk">Турбо</text>
+    <text lang="tr">Turbo</text>
+    <text lang="ja">ターボ</text>
+  </string>
+  <string key="ui.buy_bonus" maxLength="12">
+    <text lang="en">Buy Bonus</text>
+    <text lang="de">Bonusspiel kaufen</text>
+    <text lang="es">Comprar bono</text>
+    <text lang="fr">Achat bonus</text>
+    <text lang="it">Compra bonus</text>
+    <text lang="pt">Compra bônus</text>
+    <text lang="pl">Kup bonus</text>
+    <text lang="uk">Купити бонус</text>
+    <text lang="tr">Bonus al</text>
+    <text lang="ja">ボーナス購入</text>
+  </string>
+  <string key="ui.paytable">
+    <text lang="en">Paytable</text>
+    <text lang="de">Gewinntabelle</text>
+    <text lang="es">Tabla de pagos</text>
+    <text lang="fr">Table des gains</text>
+    <text lang="it">Tabella pagamenti</text>
+    <text lang="pt">Tabela de pagamentos</text>
+    <text lang="pl">Tabela wypłat</text>
+    <text lang="uk">Таблиця виплат</text>
+    <text lang="tr">Ödeme tablosu</text>
+    <text lang="ja">配当表</text>
+  </string>
+  <string key="ui.balance">
+    <text lang="en">Balance: {amount}</text>
+    <text lang="de">Guthaben: {amount}</text>
+    <text lang="es">Saldo: {amount}</text>
+    <text lang="fr">Solde : {amount}</text>
+    <text lang="it">Saldo: {amount}</text>
+    <text lang="pt">Saldo: {amount}</text>
+    <text lang="pl">Saldo: {amount}</text>
+    <text lang="uk">Баланс: {amount}</text>
+    <text lang="tr">Bakiye: {amount}</text>
+    <text lang="ja">残高：{amount}</text>
+  </string>
+  <string key="ui.win">
+    <text lang="en">Win: {amount}</text>
+    <text lang="de">Gewinn: {amount}</text>
+    <text lang="es">Ganancia: {amount}</text>
+    <text lang="fr">Gain : {amount}</text>
+    <text lang="it">Vincita: {amount}</text>
+    <text lang="pt">Ganho: {amount}</text>
+    <text lang="pl">Wygrana: {amount}</text>
+    <text lang="uk">Виграш: {amount}</text>
+    <text lang="tr">Kazanç: {amount}</text>
+    <text lang="ja">勝利金：{amount}</text>
+  </string>
+  <string key="bonus.free_spins.intro">
+    <text lang="en">{count} Free Spins awarded!</text>
+    <text lang="de">{count} Freispiele gewonnen!</text>
+    <text lang="es">¡{count} tiradas gratis!</text>
+    <text lang="fr">{count} tours gratuits accordés !</text>
+    <text lang="it">{count} giri gratis assegnati!</text>
+    <text lang="pt">{count} rodadas grátis concedidas!</text>
+    <text lang="pl">Przyznano {count} darmowych spinów!</text>
+    <text lang="uk">Нараховано {count} безкоштовних спінів!</text>
+    <text lang="tr">{count} ücretsiz dönüş kazandınız!</text>
+    <text lang="ja">フリースピンを{count}回獲得！</text>
+  </string>
+  <string key="bonus.free_spins.remaining">
+    <text lang="en">Free Spins left: {count}</text>
+    <text lang="de">Verbleibende Freispiele: {count}</text>
+    <text lang="es">Giros gratis restantes: {count}</text>
+    <text lang="fr">Tours gratuits restants : {count}</text>
+    <text lang="it">Giri gratis rimanenti: {count}</text>
+    <text lang="pt">Rodadas grátis restantes: {count}</text>
+    <text lang="pl">Pozostałe darmowe spiny:</text>
+    <text lang="uk">Залишилось безкоштовних спінів: {count}</text>
+    <text lang="tr">Kalan ücretsiz dönüş: {count}</text>
+    <text lang="ja">残りフリースピン：{count}</text>
+  </string>
+  <string key="bonus.multiplier">
+    <text lang="en">All wins are multiplied by {multiplier}.</text>
+    <text lang="de">Alle Gewinne werden mit {multiplier} multipliziert.</text>
+    <text lang="es">Todas las ganancias se multiplican por {multiplier}.</text>
+    <text lang="fr">Tous les gains sont multipliés par {multiplier}.</text>
+    <text lang="it">Tutte le vincite sono moltiplicate per {multiplier}.</text>
+    <text lang="pt">Todos os ganhos são multiplicados por {multiplier}.</text>
+    <text lang="pl">Wszystkie wygrane są mnożone przez {multiplier}.</text>
+    <text lang="uk">Усі виграші множаться на {multiplier}.</text>
+    <text lang="tr">Tüm kazançlar {multiplier} ile çarpılır.</text>
+    <text lang="ja">すべての配当が{multiplier}倍になります。</text>
+  </string>
+  <string key="bonus.respin">
+    <text lang="en">Respin! Locked symbols stay in place.</text>
+    <text lang="de">Respin! Gesperrte Symbole bleiben an ihrem Platz.</text>
+    <text lang="es">¡Re-giro! Los símbolos bloqueados se quedan en su lugar.</text>
+    <text lang="fr">Respin ! Les symboles verrouillés restent en place.</text>
+    <text lang="it">Respin! I simboli bloccati restano al loro posto.</text>
+    <text lang="pt">Respin! Os símbolos bloqueados permanecem no lugar.</text>
+    <text lang="pl">Respin! Zablokowane symbole pozostają na miejscu.</text>
+    <text lang="uk">Респін! Заблоковані символи залишаються на місці.</text>
+    <text lang="tr">Respin! Kilitli semboller yerinde kalır.</text>
+    <text lang="ja">リスピン！ロックされたシンボルはその場に残ります。</text>
+  </string>
+  <string key="jackpot.grand.won">
+    <text lang="en">You won the GRAND jackpot!</text>
+    <text lang="de">Du hast den GRAND-Jackpot gewonnen!</text>
+    <text lang="es">¡Has ganado el jackpot GRAND!</text>
+    <text lang="fr">Vous avez remporté le jackpot GRANDIOSE !</text>
+    <text lang="it">Hai vinto il jackpot GRAND!</text>
+    <text lang="pt">Você ganhou o jackpot GRAND!</text>
+    <text lang="pl">Wygrałeś jackpot GRAND!</text>
+    <text lang="uk">Ви виграли GRAND джекпот!</text>
+    <text lang="tr">GRAND jackpotu kazandınız!</text>
+    <text lang="ja">GRANDジャックポットを獲得しました！</text>
+  </string>
+  <string key="jackpot.levels">
+    <text lang="en">Four jackpots: MINI, MINOR, MAJOR and GRAND.</text>
+    <text lang="de">Vier Jackpots: MINI, MINOR, MAJOR und GRAND.</text>
+    <text lang="es">Cuatro jackpots: MINI, MINOR, MAJOR y GRAND.</text>
+    <text lang="fr">Quatre jackpots : MINI, MINOR, MAJOR et GRAND.</text>
+    <text lang="it">Quattro jackpot: MINI, MINOR, MAJOR e GRAND.</text>
+    <text lang="pt">Quatro jackpots: MINI, MINOR, MAJOR e GRAND.</text>
+    <text lang="pl">Cztery jackpoty: MINI, MINOR, MAJOR i GRAND.</text>
+    <text lang="uk">Чотири джекпоти: MINI, MINOR, MAJOR і GRAND.</text>
+    <text lang="tr">Dört jackpot: MINI, MINOR, MAJOR ve GRAND.</text>
+    <text lang="ja">4種類のジャックポット：MINI、MINOR、MAJOR、GRAND。</text>
+  </string>
+  <string key="rules.rtp">
+    <text lang="en">Theoretical RTP: {rtp}%</text>
+    <text lang="de">Theoretische Auszahlungsquote: {rtp} %</text>
+    <text lang="es">RTP teórico: {rtp} %</text>
+    <text lang="fr">RTP théorique : {rtp} %</text>
+    <text lang="it">RTP teorico: {rtp}%</text>
+    <text lang="pt">RTP teórico: {rtp}%</text>
+    <text lang="pl">Teoretyczny RTP: {rtp}%</text>
+    <text lang="uk">Теоретичний RTP: {rtp}%</text>
+    <text lang="tr">Teorik RTP: %{rtp}</text>
+    <text lang="ja">理論上のRTP：{rtp}%</text>
+  </string>
+  <string key="rules.max_win">
+    <text lang="en">Maximum win: {amount}.</text>
+    <text lang="de">Maximaler Gewinn: {amount}.</text>
+    <text lang="es">Ganancia máxima: {amount}.</text>
+    <text lang="fr">Gain maximal : {amount}.</text>
+    <text lang="it">Vincita massima: {amount}.</text>
+    <text lang="pt">Ganho máximo: {amount}.</text>
+    <text lang="pl">Maksymalna wygrana: {amount}.</text>
+    <text lang="uk">Максимальний виграш: {amount}.</text>
+    <text lang="tr">Maksimum kazanç: {amount}.</text>
+    <text lang="ja">最大配当：{amount}。</text>
+  </string>
+  <string key="rules.disclaimer">
+    <text lang="en">All game results are determined by a certified random number generator.</text>
+    <text lang="de">Alle Spielergebnisse werden von einem zertifizierten Zufallszahlengenerator bestimmt.</text>
+    <text lang="es">Todos los resultados se determinan mediante un generador de números aleatorios certificado.</text>
+    <text lang="fr">Tous les résultats sont déterminés par un générateur de nombres aléatoires certifié.</text>
+    <text lang="it">Tutti i risultati sono determinati da un generatore di numeri casuali certificato.</text>
+    <text lang="pt">Todos os resultados são determinados por um gerador de números aleatórios certificado.</text>
+    <text lang="pl">Wszystkie wyniki gry są ustalane przez certyfikowany generator liczb losowych.</text>
+    <text lang="uk">Усі результати гри визначає сертифікований генератор випадкових чисел.</text>
+    <text lang="tr">Tüm oyun sonuçları sertifikalı bir rastgele sayı üreteci tarafından belirlenir.</text>
+    <text lang="ja"></text>
+  </string>
+</strings>

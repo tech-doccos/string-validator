@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1216" height="684" viewBox="0 0 1216 684" role="img" aria-label="String validator report for the Star Harbor example, grouped by language">
+  <rect width="1216" height="684" rx="10" fill="#0d1117"/>
+  <path d="M0 10 a10 10 0 0 1 10 -10 h1196 a10 10 0 0 1 10 10 v20 h-1216 z" fill="#161b22"/>
+  <circle cx="20" cy="15" r="6" fill="#ff5f57"/><circle cx="40" cy="15" r="6" fill="#febc2e"/><circle cx="60" cy="15" r="6" fill="#28c840"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#c9d1d9">
+    <text x="20" y="58" xml:space="preserve"><tspan fill="#79c0ff">$</tspan> node cli.js strings.xml</text>
+    <text x="20" y="78" xml:space="preserve"><tspan font-weight="700">strings.xml  en</tspan>  <tspan fill="#7ee787">(no problems)</tspan></text>
+    <text x="20" y="98" xml:space="preserve"></text>
+    <text x="20" y="118" xml:space="preserve"><tspan font-weight="700">strings.xml  de</tspan>  (1 error)</text>
+    <text x="20" y="138" xml:space="preserve"><tspan fill="#ff7b72" font-weight="700">ERROR  </tspan> strings.xml:64 de [ui.buy_bonus]  The text is 17 characters long, but the limit is 12.</text>
+    <text x="20" y="158" xml:space="preserve"></text>
+    <text x="20" y="178" xml:space="preserve"><tspan font-weight="700">strings.xml  es</tspan>  (1 error)</text>
+    <text x="20" y="198" xml:space="preserve"><tspan fill="#ff7b72" font-weight="700">ERROR  </tspan> strings.xml:113 es [bonus.free_spins.intro]  "Free Spins" must be translated as "Giros gratis", but the approved term was not found.</text>
+    <text x="20" y="218" xml:space="preserve"></text>
+    <text x="20" y="238" xml:space="preserve"><tspan font-weight="700">strings.xml  fr</tspan>  (1 error)</text>
+    <text x="20" y="258" xml:space="preserve"><tspan fill="#ff7b72" font-weight="700">ERROR  </tspan> strings.xml:162 fr [jackpot.grand.won]  "GRAND" must stay unchanged in every language, but it was not found.</text>
+    <text x="20" y="278" xml:space="preserve"></text>
+    <text x="20" y="298" xml:space="preserve"><tspan font-weight="700">strings.xml  it</tspan>  (1 warning)</text>
+    <text x="20" y="318" xml:space="preserve"><tspan fill="#e3b341">WARNING</tspan> strings.xml:20 it [ui.bet]  The text starts or ends with a space. This can affect alignment and line wrapping.</text>
+    <text x="20" y="338" xml:space="preserve"></text>
+    <text x="20" y="358" xml:space="preserve"><tspan font-weight="700">strings.xml  pt</tspan>  <tspan fill="#7ee787">(no problems)</tspan></text>
+    <text x="20" y="378" xml:space="preserve"></text>
+    <text x="20" y="398" xml:space="preserve"><tspan font-weight="700">strings.xml  pl</tspan>  (1 error)</text>
+    <text x="20" y="418" xml:space="preserve"><tspan fill="#ff7b72" font-weight="700">ERROR  </tspan> strings.xml:129 pl [bonus.free_spins.remaining]  Placeholders don't match the source: "{count}" is missing.</text>
+    <text x="20" y="438" xml:space="preserve"></text>
+    <text x="20" y="458" xml:space="preserve"><tspan font-weight="700">strings.xml  uk</tspan>  <tspan fill="#7ee787">(no problems)</tspan></text>
+    <text x="20" y="478" xml:space="preserve"></text>
+    <text x="20" y="498" xml:space="preserve"><tspan font-weight="700">strings.xml  tr</tspan>  (1 error)</text>
+    <text x="20" y="518" xml:space="preserve"><tspan fill="#ff7b72" font-weight="700">ERROR  </tspan> strings.xml:39 tr [ui.autoplay]  The tr translation is missing.</text>
+    <text x="20" y="538" xml:space="preserve"></text>
+    <text x="20" y="558" xml:space="preserve"><tspan font-weight="700">strings.xml  ja</tspan>  (1 error)</text>
+    <text x="20" y="578" xml:space="preserve"><tspan fill="#ff7b72" font-weight="700">ERROR  </tspan> strings.xml:216 ja [rules.disclaimer]  The translation is empty.</text>
+    <text x="20" y="598" xml:space="preserve"></text>
+    <text x="20" y="618" xml:space="preserve"><tspan fill="#79c0ff">NOTE</tspan>    "Respin" has no approved tr translation in the termbase.</text>
+    <text x="20" y="638" xml:space="preserve"></text>
+    <text x="20" y="658" xml:space="preserve"><tspan fill="#ff7b72" font-weight="700">6 errors, 1 warning.</tspan></text>
+  </g>
+</svg>

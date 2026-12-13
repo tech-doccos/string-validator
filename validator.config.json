@@ -1,0 +1,5 @@
+{
+  "languages": ["en", "de", "es", "fr", "it", "pt", "pl", "uk", "tr", "ja"],
+  "keyPattern": "^[a-z][a-z0-9_]*(\\.[a-z0-9_]+)+$",
+  "allowedPlaceholders": ["count", "amount", "multiplier", "rtp"]
+}

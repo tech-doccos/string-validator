@@ -1,0 +1,25 @@
+{
+  "name": "string-validator",
+  "version": "2.0.0",
+  "description": "Checks multilingual game-string files (XML) for structure, placeholder, length and terminology errors before they reach the game client.",
+  "type": "module",
+  "bin": {
+    "string-validator": "cli.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "report:svg": "node scripts/report-svg.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tech-doccos/string-validator.git"
+  },
+  "license": "MIT",
+  "private": true,
+  "dependencies": {
+    "fast-xml-parser": "^5.12.1"
+  }
+}

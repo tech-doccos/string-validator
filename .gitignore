@@ -1,0 +1,6 @@
+node_modules/
+.DS_Store
+
+# Local OpenSpec skill files for Claude Code; the specs themselves are in openspec/
+.claude/
+.agents/

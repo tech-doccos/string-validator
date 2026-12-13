@@ -1,0 +1,22 @@
+{
+  "terms": {
+    "Spin": {
+      "de": "Drehen", "es": "Giro", "fr": "Tour", "it": "Giro", "pt": "Giro",
+      "pl": "Spin", "uk": ["Спін", "Спіну", "Спіни"], "tr": "Çevir", "ja": "スピン"
+    },
+    "Bet": {
+      "de": "Einsatz", "es": "Apuesta", "fr": "Mise", "it": "Puntata", "pt": "Aposta",
+      "pl": ["Zakład", "Zakładu"], "uk": ["Ставка", "Ставку", "Ставки"], "tr": "Bahis", "ja": "ベット"
+    },
+    "Free Spins": {
+      "de": "Freispiele", "es": "Giros gratis", "fr": "Tours gratuits", "it": "Giri gratis",
+      "pt": "Rodadas grátis", "pl": ["Darmowe spiny", "Darmowych spinów"],
+      "uk": ["Безкоштовні спіни", "Безкоштовних спінів", "Безкоштовними спінами"], "tr": "Ücretsiz dönüş", "ja": "フリースピン"
+    },
+    "Respin": {
+      "de": "Respin", "es": "Re-giro", "fr": "Respin", "it": "Respin", "pt": "Respin",
+      "pl": "Respin", "uk": "Респін", "ja": "リスピン"
+    }
+  },
+  "doNotTranslate": ["MINI", "MINOR", "MAJOR", "GRAND"]
+}
